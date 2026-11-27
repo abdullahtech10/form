@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Mentorship Application Form</title>
+</head>
+
+<body>
+    <header>
+        <h1>Web Development Mentorship Application</h1>
+        <p>Complete the form below to apply for our mentorship programme.</p>
+    </header>
+
+    <main>
+        <form method="post" action="/submit-application" aria-label="Mentorship Application Form">
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="full_name" placeholder="Enter your full name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+2348012345678" minlength="11" maxlength="20"
+                        required>
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="date_of_birth" required>
+                </p>
+
+                <p>Gender:</p>
+
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="prefer-not-to-say" name="gender" value="prefer_not_to_say">
+                <label for="prefer-not-to-say">Prefer not to say</label>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Development Information -->
+            <fieldset>
+                <legend>Development Information</legend>
+
+                <p>
+                    <label for="experience">Current Experience Level:</label>
+                    <select id="experience" required>
+                        <option value="">Select your experience level</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </p>
+
+                <p>Areas of Interest (Select all that apply):</p>
+
+                <input type="checkbox" id="frontend" value="frontend">
+                <label for="frontend">Frontend Development</label>
+
+                <br>
+
+                <input type="checkbox" id="backend" value="backend">
+                <label for="backend">Backend Development</label>
+
+                <br>
+
+                <input type="checkbox" id="mobile" value="mobile">
+                <label for="mobile">Mobile App Development</label>
+
+                <br>
+
+                <input type="checkbox" id="ui-ux" n value="ui_ux">
+                <label for="ui-ux">UI/UX Design</label>
+
+                <br>
+
+                <input type="checkbox" id="fullstack" value="fullstack">
+                <label for="fullstack">Full-Stack Development</label>
+
+                <p>
+                    <label for="learning-track">Preferred Learning Track:</label>
+                    <select id="learning-track" required>
+                        <option value="">Choose a learning track</option>
+                        <option value="frontend">Frontend Development</option>
+                        <option value="backend">Backend Development</option>
+                        <option value="mobile">Mobile Development</option>
+                        <option value="fullstack">Full-Stack Development</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="github">GitHub Profile URL:</label>
+                    <input type="url" id="github" name="github_url" placeholder="https://github.com/username"
+                        maxlength="2048">
+                </p>
+
+                <p>
+                    <label for="reason">Why do you want to join this mentorship?</label>
+                    <br>
+                    <textarea id="reason" name="reason_for_joining" rows="6" cols="50" minlength="20" maxlength="1000"
+                        placeholder="Tell us about your goals and what you hope to learn..." required></textarea>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Other Information -->
+            <fieldset>
+                <legend>Availability and Agreement</legend>
+
+                <p>
+                    <label for="availability">How many hours can you dedicate weekly?</label>
+                    <select id="availability" name="weekly_availability" required>
+                        <option value="">Select your availability</option>
+                        <option value="1-3">1–3 hours</option>
+                        <option value="4-6">4–6 hours</option>
+                        <option value="7-10">7–10 hours</option>
+                        <option value="10+">More than 10 hours</option>
+                    </select>
+                </p>
+
+                <p>
+                    <input type="checkbox" id="agreement" name="mentorship_agreement" value="agreed" required>
+                    <label for="agreement">
+                        I have read and agree to follow the mentorship rules and guidelines.
+                    </label>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit Application</button>
+
+            <button type="reset">Clear Form</button>
+
+
+        </form>
+    </main>
+</body>
+
+</html>
