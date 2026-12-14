@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -40,16 +41,19 @@
                     <input type="date" id="dob" name="date_of_birth" required>
                 </p>
 
-                <p>Gender:</p>
+                <!-- Gender -->
+                <fieldset>
+                    <legend>Gender</legend>
 
-                <input type="radio" id="male" name="gender" value="male" required>
-                <label for="male">Male</label>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
 
-                <input type="radio" id="female" name="gender" value="female">
-                <label for="female">Female</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
 
-                <input type="radio" id="prefer-not-to-say" name="gender" value="prefer_not_to_say">
-                <label for="prefer-not-to-say">Prefer not to say</label>
+                    <input type="radio" id="prefer-not-to-say" name="gender" value="prefer_not_to_say">
+                    <label for="prefer-not-to-say">Prefer not to say</label>
+                </fieldset>
 
             </fieldset>
 
@@ -61,7 +65,7 @@
 
                 <p>
                     <label for="experience">Current Experience Level:</label>
-                    <select id="experience" required>
+                    <select id="experience" name="experience_level" required>
                         <option value="">Select your experience level</option>
                         <option value="beginner">Beginner</option>
                         <option value="intermediate">Intermediate</option>
@@ -69,34 +73,38 @@
                     </select>
                 </p>
 
-                <p>Areas of Interest (Select all that apply):</p>
+                <!-- Areas of Interest -->
+                <fieldset>
+                    <legend>Areas of Interest (Select all that apply)</legend>
 
-                <input type="checkbox" id="frontend" value="frontend">
-                <label for="frontend">Frontend Development</label>
+                    <input type="checkbox" id="frontend" name="interests[]" value="frontend">
+                    <label for="frontend">Frontend Development</label>
 
-                <br>
+                    <br>
 
-                <input type="checkbox" id="backend" value="backend">
-                <label for="backend">Backend Development</label>
+                    <input type="checkbox" id="backend" name="interests[]" value="backend">
+                    <label for="backend">Backend Development</label>
 
-                <br>
+                    <br>
 
-                <input type="checkbox" id="mobile" value="mobile">
-                <label for="mobile">Mobile App Development</label>
+                    <input type="checkbox" id="mobile" name="interests[]" value="mobile">
+                    <label for="mobile">Mobile App Development</label>
 
-                <br>
+                    <br>
 
-                <input type="checkbox" id="ui-ux" n value="ui_ux">
-                <label for="ui-ux">UI/UX Design</label>
+                    <input type="checkbox" id="ui-ux" name="interests[]" value="ui_ux">
+                    <label for="ui-ux">UI/UX Design</label>
 
-                <br>
+                    <br>
 
-                <input type="checkbox" id="fullstack" value="fullstack">
-                <label for="fullstack">Full-Stack Development</label>
+                    <input type="checkbox" id="fullstack" name="interests[]" value="fullstack">
+                    <label for="fullstack">Full-Stack Development</label>
+
+                </fieldset>
 
                 <p>
                     <label for="learning-track">Preferred Learning Track:</label>
-                    <select id="learning-track" required>
+                    <select id="learning-track" name="learning_track" required>
                         <option value="">Choose a learning track</option>
                         <option value="frontend">Frontend Development</option>
                         <option value="backend">Backend Development</option>
@@ -130,9 +138,9 @@
                     <label for="availability">How many hours can you dedicate weekly?</label>
                     <select id="availability" name="weekly_availability" required>
                         <option value="">Select your availability</option>
-                        <option value="1-3">1–3 hours</option>
-                        <option value="4-6">4–6 hours</option>
-                        <option value="7-10">7–10 hours</option>
+                        <option value="1-3">1-3 hours</option>
+                        <option value="4-6">4-6 hours</option>
+                        <option value="7-10">7-10 hours</option>
                         <option value="10+">More than 10 hours</option>
                     </select>
                 </p>
@@ -151,7 +159,6 @@
             <button type="submit">Submit Application</button>
 
             <button type="reset">Clear Form</button>
-
 
         </form>
     </main>
